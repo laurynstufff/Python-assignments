@@ -1,4 +1,4 @@
-# Module 1 Assignment
+
 # This program demonstrates variables, string concatenation, and printing output.
 # It will display the phrase: "It is raining cats and dogs."
 
@@ -8,3 +8,4 @@ d = "dogs"
 s = "It is raining " + c + " and " + d + "."
 
 print(s)
+
